@@ -1,0 +1,16 @@
+{
+  "name": "stremio-iptv-org-addon",
+  "version": "1.0.0",
+  "description": "Addon de Stremio para acceder a canales IPTV públicos de todo el mundo, impulsado por iptv-org",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
